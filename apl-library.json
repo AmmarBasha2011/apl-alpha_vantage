@@ -1,0 +1,20 @@
+{
+  "name": "alpha_vantage",
+  "package": "alpha_vantage",
+  "version": "1.0.0",
+  "title": "مكتبة alpha_vantage — مكتبة alpha_vantage للغة APL للغة APL",
+  "description": "مكتبة alpha_vantage للغة APL. كلمات عربية للغة APL تلف حزمة alpha_vantage.",
+  "entry": "alpha_vantage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alpha_vantage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alpha_vantage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alpha_vantage"
+}
