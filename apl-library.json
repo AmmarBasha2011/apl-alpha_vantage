@@ -3,7 +3,7 @@
  "package": "alpha_vantage",
  "version": "1.0.0",
  "title": "مكتبة alpha_vantage للغة APL",
- "description": "مكتبة alpha_vantage للغة APL. كلمات عربية للغة APL تلف حزمة alpha_vantage.",
+ "description": "جلب بيانات الأسهم من Alpha Vantage بأسماء عربية: طلبات غير متزامنة، وإعداد الوكيل، وإغلاق الاتصال.",
  "entry": "alpha_vantage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
